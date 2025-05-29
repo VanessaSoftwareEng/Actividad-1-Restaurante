@@ -1,0 +1,114 @@
+<!DOCTYPE html> <!-- Define el tipo de documento HTML5 -->
+<html lang="en"> <!-- Establece el idioma del contenido -->
+<head>
+    <meta charset="UTF-8"> <!-- Codificación de caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Hace el sitio responsive en móviles -->
+    <title>La Frida - Cocina Gourmet</title> <!-- Título que aparece en la pestaña del navegador -->
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="reset.css"> <!-- Reset moderno para normalizar estilos -->
+    <link rel="stylesheet" href="styles.css"> <!-- Estilos personalizados del sitio -->
+
+    <link rel="shortcut icon" href="Icononavegador.png" type="image/png"> <!-- Icono del navegador -->
+</head>
+
+<body>
+    <!-- Encabezado con logo y navegación -->
+    <header>
+        <div class="logo">
+            <img src="Logo.png" alt="La Frida Logo"> <!-- Logo del restaurante -->
+        </div>
+        <nav>
+            <!-- Navegación por secciones -->
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección hero/banner -->
+    <section class="hero" id="inicio">
+        <h1>Sabores que enamoran</h1> <!-- Lema principal -->
+        <p>Explora una experiencia</p> <!-- Subtítulo atractivo -->
+        <a href="#menu" class="btn">Ver Menú</a> <!-- Botón con enlace directo al menú -->
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section class="about" id="nosotros">
+        <h2>Nuestra Misión y Visión</h2>
+        <p><strong>Misión:</strong> Ofrecer una experiencia gastronómica simulada que refleje los principios de la cocina gourmet.</p>
+        <p><strong>Visión:</strong> Convertirnos en un ejemplo académico de representación digital para un restaurante ficticio.</p>
+
+        <br><br> <!-- Espaciado visual -->
+
+        <h3>Chefs</h3>
+        <!-- Información de los chefs -->
+        <p>Alexi Beltrán - Chef Principal</p>
+            <img src="Alexi beltrán.png" alt="Alexi Beltrán - Chef Principal">
+        <p>Pedro Fernandes - Sub Chef</p>
+            <img src="Pedro fernandes.png" alt="Pedro Fernandes - Sub Chef">
+    </section>
+
+    <!-- Sección Menú -->
+    <section class="menu" id="menu">
+        <h2>Nuestras Especialidades</h2>
+        <div class="menu__cards"> <!-- Contenedor de tarjetas de menú -->
+
+            <!-- Tarjeta individual de menú -->
+            <div class="menu-card">
+                <div class="menu-card__image"><img src="Cocina Italiana.png" alt="Plato Italiano"></div>
+                <div class="menu-card__content">
+                    <h3 class="menu-card__title">Cocina Italiana</h3>
+                    <p class="menu-card__description">Pasta fresca con salsa de tomate casera y albahaca.</p>
+                    <p class="menu-card__price">$25.000</p>
+                </div>
+            </div>
+
+            <!-- Repetición del mismo patrón para cada plato -->
+            <div class="menu-card">
+                <div class="menu-card__image"><img src="Cocina francesa.png" alt="Plato Francés"></div>
+                <div class="menu-card__content">
+                    <h3 class="menu-card__title">Cocina Francesa</h3>
+                    <p class="menu-card__description">Ratatouille clásico con hierbas provenzales.</p>
+                    <p class="menu-card__price">$30.000</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-card__image"><img src="Cocina argentina.png" alt="Plato Argentino"></div>
+                <div class="menu-card__content">
+                    <h3 class="menu-card__title">Cocina Argentina</h3>
+                    <p class="menu-card__description">Asado a la parrilla con chimichurri tradicional.</p>
+                    <p class="menu-card__price">$35.000</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-card__image"><img src="Cocina vegana.png" alt="Plato Vegano"></div>
+                <div class="menu-card__content">
+                    <h3 class="menu-card__title">Cocina Vegana</h3>
+                    <p class="menu-card__description">Bowl de quinoa con verduras salteadas.</p>
+                    <p class="menu-card__price">$20.000</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <div class="menu-card__image"><img src="Cocina oriental.png" alt="Plato Oriental"></div>
+                <div class="menu-card__content">
+                    <h3 class="menu-card__title">Cocina Oriental</h3>
+                    <p class="menu-card__description">Sushi mixto con salsa de soya y wasabi.</p>
+                    <p class="menu-card__price">$28.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página con información de contacto -->
+    <footer id="contacto">
+        <p><strong>Dirección:</strong> Avenida 40c, Bello</p>
+        <p><strong>Teléfono:</strong> 3000 000 000</p>
+        <p><strong>Horario:</strong> Lunes a Domingo de 6:00 p.m. a 10:00 p.m.</p>
+    </footer>
+</body>
+</html>

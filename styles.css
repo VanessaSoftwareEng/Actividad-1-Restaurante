@@ -1,0 +1,182 @@
+/* ================================
+   Variables CSS personalizadas
+   ================================ */
+:root {
+    --primary-color: #e07a5f; /* Color principal (botones, detalles) */
+    --secondary-color: #f4e1d2; /* Fondo para secciones principales */
+    --text-color: #333; /* Color del texto general */
+    --background-color: #fdfaf6; /* Color de fondo del cuerpo */
+    --font-family: 'Arial', sans-serif; /* Fuente general del sitio */
+    --heading-size: 32px; /* Tamaño de títulos */
+    --paragraph-size: 18px; /* Tamaño de párrafos */
+}
+
+/* ================================
+   Estilos globales del cuerpo
+   ================================ */
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* ================================
+   Encabezado fijo con logo y menú
+   ================================ */
+header {
+    display: flex; /* Distribuye horizontalmente logo y navegación */
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--secondary-color);
+    position: fixed; /* Permanece fijo al hacer scroll */
+    top: 0;
+    width: 100%;
+    z-index: 10; /* Se asegura de estar por encima del contenido */
+}
+
+/* Logo del restaurante */
+.logo img {
+    max-width: 180px; /* Tamaño máximo del logo */
+}
+
+/* Contenedor del menú de navegación */
+nav {
+    display: flex;
+    gap: 20px; /* Espacio entre enlaces */
+}
+    
+/* Pseudoclase para cuando pasas el mouse el menú de navegación */
+nav a:hover {
+    color:peru;
+    text-decoration: none; /* Corrección aplicada */
+}
+
+/* Enlaces del menú */
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.hero a:hover {
+    background-color:peru;
+    text-decoration: none; /* Corrección aplicada */
+}
+
+/* ================================
+   Sección hero o principal
+   ================================ */
+.hero {
+    text-align: center;
+    padding: 200px 20px 60px; /* Espaciado grande para destacar */
+    background-color: var(--secondary-color);
+}
+
+.hero h1 {
+    font-size: var(--heading-size);
+}
+
+.hero p {
+    font-size: var(--paragraph-size);
+    margin: 10px 0 20px;
+}
+
+/* Botón principal */
+.btn {
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* ================================
+   Secciones "Nosotros" y "Menú"
+   ================================ */
+.about, .menu {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Título de sección menú */
+.menu h2 {
+    font-size: var(--heading-size);
+    margin-bottom: 30px;
+}
+
+/* Contenedor de tarjetas del menú */
+.menu__cards {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 columna por defecto (móvil) */
+    gap: 20px;
+}
+
+/* Tarjeta individual del menú */
+.menu-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden; /* Evita que los bordes sobresalgan */
+    text-align: left;
+}
+
+/* Imagen dentro de cada tarjeta */
+.menu-card__image img {
+    width: 100%; /* Se adapta al ancho del contenedor */
+}
+
+/* Contenido textual de la tarjeta */
+.menu-card__content {
+    padding: 15px;
+}
+
+/* Título del plato */
+.menu-card__title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Descripción del plato */
+.menu-card__description {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Precio del plato */
+.menu-card__price {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+/* ================================
+   Pie de página
+   ================================ */
+footer {
+    background-color: var(--secondary-color);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* ================================
+   Tablet: de 768 px a 1023 px
+   ================================ */
+@media (min-width: 750px) and (max-width: 1023px) {
+    .menu__cards {
+        grid-template-columns: repeat(2, 1fr); /* 2 columnas en tablet */
+    }
+}
+
+/* ================================
+   Escritorio: de 1024px en adelante
+   ================================ */
+@media (min-width: 1024px) {
+    .menu__cards {
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas en escritorio */
+    }
+
+    nav {
+        gap: 30px; /* Más espacio entre enlaces en pantallas grandes */
+    }
+}
